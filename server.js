@@ -13,11 +13,11 @@ app.use(bodyParser.json({ limit: '10mb' }));
 
 // --- CONFIGURATION ---
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI || "mongodb://localhost:27017/syfun_db";
-const JWT_SECRET = process.env.JWT_SECRET || "syfun_secret_key_change_this_later";
+const MONGO_URI = process.env.MONGO_URI;
+const JWT_SECRET = process.env.JWT_SECRET;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 // Using standard flash model or your preview model
-const MODEL_NAME = "gemini-1.5-flash"; 
+const MODEL_NAME = "gemini-3-flash-preview"; 
 
 // --- DATABASE CONNECTION ---
 mongoose.connect(MONGO_URI)
